@@ -1,0 +1,1 @@
+Contributions are always welcome. If you have find any issues with Model Queue Controller, please report them to the [Github Issues Tracker](https://github.com/jefking/King.Route/issues?sort=created&direction=desc&state=open).
